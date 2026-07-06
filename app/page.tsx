@@ -1,10 +1,7 @@
 export default function Home() {
   return (
-    <main>
-      <h1>rola de paçoca
-      
-      </h1>
-      <p>Funcionou!</p>
+    <main className="p-10">
+      <h1>Bem-vindo ao CineFlix</h1>
     </main>
   );
 }
